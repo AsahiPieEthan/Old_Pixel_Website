@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixelator — Login</title>
+  <link rel="icon" type="image/png" href="https://i.pinimg.com/originals/3e/46/a3/3e46a37b767675b8f7c387b3ba70192f.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=Poppins:wght@200;400;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <script defer src="app.js"></script>
+</head>
+<body class="auth-page">
+
+<!-- ─── Header ─── -->
+<header class="header">
+  <div class="header-container">
+    <img src="https://media.tenor.com/8HaTOA3o0OoAAAAi/pixel-cat.gif" class="header-logo" alt="logo">
+
+    <div class="header-content">
+      <div class="header-title">✦ P i x e l a t o r ✦</div>
+      <nav class="menu">
+        <a href="index.html#about"    class="menu-link">About Us</a>
+        <a href="index.html#purpose"  class="menu-link">Purpose</a>
+        <a href="index.html#features" class="menu-link">Features</a>
+        <a href="https://www.w3schools.com/" class="menu-link"><em>Practice!</em></a>
+      </nav>
+    </div>
+
+    <div class="auth-buttons">
+      <a href="login.html"  class="auth-btn login">Login</a>
+      <a href="signup.html" class="auth-btn signup">Sign Up</a>
+    </div>
+  </div>
+</header>
+
+
+<!-- ─── Login Form ─── -->
+<section class="auth-bg-section">
+  <div class="auth-card">
+    <h2>Login</h2>
+    <p class="auth-sub">Welcome back, Pixelatorian!</p>
+
+    <!-- Social Login -->
+    <a href="https://facebook.com/" target="_blank" class="auth-social-btn">
+      <i class="fab fa-facebook"></i> Login with Facebook
+    </a>
+    <a href="https://instagram.com/" target="_blank" class="auth-social-btn">
+      <i class="fab fa-instagram"></i> Login with Instagram
+    </a>
+
+    <div class="auth-divider">─── OR ───</div>
+
+    <!-- Credential Form -->
+    <div id="login-msg"></div>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button class="auth-submit" id="login-btn">Login</button>
+
+    <p style="text-align:center;margin-top:16px;font-size:0.85rem;color:rgba(255,255,255,0.4);">
+      Don't have an account? <a href="signup.html" style="color:#c084fc;text-decoration:none;">Sign Up</a>
+    </p>
+  </div>
+</section>
+
+
+<!-- ─── Footer ─── -->
+<footer class="footer">
+  <div class="footer-container">
+    <p class="footer-logo">✦ Pixelator ✦</p>
+    <div class="social-links">
+      <a href="https://www.facebook.com/pan.weiijin" target="_blank" class="social-link fb-link"><i class="fab fa-facebook"></i></a>
+      <a href="https://www.instagram.com/3than_1110/" target="_blank" class="social-link ig-link"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.pinterest.com/asahisanp/"  target="_blank" class="social-link pin-link"><i class="fab fa-pinterest"></i></a>
+      <a href="#" target="_blank" class="social-link twitter-link"><i class="fab fa-twitter"></i></a>
+      <a href="#" target="_blank" class="social-link reddit-link"><i class="fab fa-reddit"></i></a>
+      <a href="#" target="_blank" class="social-link discord-link"><i class="fab fa-discord"></i></a>
+    </div>
+    <hr class="footer-divider">
+    <p><i class="fab fa-whatsapp"></i> +60 11 1217 2694 &nbsp;|&nbsp; +60 11 5956 0223</p>
+    <p>© 2025 Pixelator. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('login-btn').addEventListener('click', function () {
+    const user = document.getElementById('username').value.trim();
+    const pass = document.getElementById('password').value;
+    const msg  = document.getElementById('login-msg');
+
+    if (!user || !pass) {
+      msg.className = 'auth-msg error';
+      msg.textContent = 'Please fill in both fields.';
+      return;
+    }
+
+    msg.className = 'auth-msg success';
+    msg.textContent = 'Logged in successfully! ✅';
+  });
+</script>
+
+</body>
+</html>
