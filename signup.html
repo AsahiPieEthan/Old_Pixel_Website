@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>signUp</title>
+    <link rel="icon" type="image/png" href="https://i.pinimg.com/originals/3e/46/a3/3e46a37b767675b8f7c387b3ba70192f.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=MedievalSharp&family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+  body {
+  margin: 0;
+  padding: 0;
+  background-color: purple;
+  color: white;
+  
+}
+
+/* Center only this section */
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+        .container{
+            background-color: rgba(252, 254, 255, 0.548);
+            padding:30px;
+            display:flex;
+            justify-content: center;
+            text-align: center;
+            flex-direction: column;
+            width:400px;
+            border:solid black;
+            border-radius: 10px;
+             color:rgb(12, 12, 12);
+             gap:15px;
+        }
+
+        input {
+            margin:5px 0px;
+            height:35px;
+            border-radius: 10px;
+            padding:10px;
+            box-shadow: black;
+            font-family: "Pixelify Sans", sans-serif;
+        }
+
+        .container button {
+            background-color: black;
+            color:white;
+            font-size: 20px;
+            padding:10px;
+            border-radius:10px;
+   font-family: "Pixelify Sans", sans-serif;
+    transition:all 0.3 ease;
+        }
+
+        .container button:hover {
+          background-color:rgb(41, 40, 40);
+          color:rgb(0, 140, 255);
+        }
+
+         .login-title h1{
+          text-align: center;
+         }
+
+      .ref-login {
+  display: flex;
+  justify-content: center;
+  margin: 5px 0;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  background-color: black;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  width: 250px;
+  font-size: 16px;
+  transition: background-color 0.5s ease, color 0.5s ease;
+  font-family: "Pixelify Sans", sans-serif;
+}
+
+
+.social-link:hover {
+  background-color: rgb(37, 37, 37);
+  color:rgb(5, 149, 216);
+
+}
+
+.social-links {
+  display: flex;
+  padding: 10px 20px;
+  border-radius: 8px;
+  width:250px;
+  font-size: 16px;
+  justify-content:center;
+  align-items: center;
+}
+
+
+.footer {
+  background-color: black;
+  display: flex;
+  flex-direction: column;   
+  align-items: center;    
+  justify-content: center; 
+  text-align: center;      
+  padding: 40px 0;         
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;                /* space between each block */
+}
+
+
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <img src="https://media.tenor.com/8HaTOA3o0OoAAAAi/pixel-cat.gif" class="header-logo">
+            
+            <div class="header-content">
+                <div class="header-title"><em>⸳ • ∘ P i x e l a t o r ∘ • ⸳</em></div>
+                <nav class="menu">
+                    <a href="#Info" class="menu-link">About Us</a>
+                    <a href="#Purpose" class="menu-link">Web Purpose</a> 
+                    <a href="https://www.w3schools.com/" class="menu-link"><em>Practice!</em></a>
+                </nav>
+            </div>
+            
+
+            <!--Login/Signup-->
+          
+
+            <div class="auth-buttons">
+              
+      <button class="auth-btn login">Login</button>
+      <button class="auth-btn signup">Sign Up</button>
+    </div>
+  </div>
+</header>
+        </div>
+    </header>
+<!-- Login Section -->
+ <section style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://media1.giphy.com/media/NKEt9elQ5cR68/giphy.gif');background-blend-mode: darken; background-size: cover; background-position: center center; background-repeat: no-repeat; min-height:100VH; width: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; color: white;">
+<div class="login-wrapper">
+    
+  <div class="container">
+  <h1 style="margin-bottom:10px; text-align: center;">Sign Up with</h1>
+
+  <div class="ref-login">
+    <a href="https://facebook.com/YOUR_HANDLE" target="_blank" class="social-link">
+      <i class="fab fa-facebook"></i> Facebook
+    </a>
+  </div>
+
+  <div class="ref-login">
+    <a href="https://instagram.com/YOUR_HANDLE" target="_blank" class="social-link">
+      <i class="fab fa-instagram"></i> Instagram
+    </a>
+  </div>
+
+  <h1 style="font-size: 40px; margin: 20px 0 10px; font-family: sans-serif;"><em>---- OR ----</em></h1>
+
+  <p><b>Enter your <em>WebPen</em></b></p>
+  <input type="text" placeholder="First Name">
+   <input type="text" placeholder="Last Name">
+ <input type="password" id="password" placeholder="Password">
+<input type="password" id="confirm-password" placeholder="Confirm Password">
+   <input type="text" placeholder="Email">
+
+  <button id="register-btn">Register</button>
+
+</div>
+
+
+</div>
+</section>
+
+
+    <footer class="footer">
+       <div class = "footer-container">
+          <h1>For your information you may contact me on:</h1>
+    
+         <div class="social-links">
+  <a href="https://www.facebook.com/pan.weiijin" target="_blank" class="social-link fb-link">
+    <i class="fab fa-facebook"></i> 
+  </a>
+  <a href="https://www.instagram.com/3than_1110/" target="_blank" class="social-link ig-link">
+    <i class="fab fa-instagram"></i> 
+  </a>
+  <a href="https://www.pinterest.com/asahisanp/" target="_blank" class="social-link pin-link">
+    <i class="fab fa-pinterest"></i> 
+  </a>
+  <a href="https://twitter.com/YOUR_HANDLE" target="_blank" class="social-link twitter-link">
+    <i class="fab fa-twitter"></i>
+  </a>
+  <a href="https://twitter.com/YOUR_HANDLE" target="_blank" class="social-link reddit-link">
+    <i class="fab fa-reddit"></i>
+  </a>
+  <a href="https://twitter.com/YOUR_HANDLE" target="_blank" class="social-link discord-link">
+    <i class="fab fa-discord"></i>
+  </a>
+</div>
+
+
+           <p><i class="fab fa-whatsapp"></i>Whatsapp:</p>
+             <p> +60 11 1217 2694 <br> +60 11 5956 0223</p>
+           
+          
+          <p>© 2025 Pixelator. All rights reserved.</p>
+        </div>
+
+    </footer>
+
+    <script>
+ const registerBtn = document.getElementById("register-btn");
+  registerBtn.addEventListener("click", function () {
+    const password = document.getElementById("password").value;
+    const confirmPassword = document.getElementById("confirm-password").value;
+
+
+    // Define password criteria
+    
+    const minLength = 8;
+    const hasUpperCase = /[A-Z]/.test(password);
+    const hasLowerCase = /[a-z]/.test(password);
+    const hasNumber = /\d/.test(password);
+    const hasSymbol = /[^A-Za-z0-9]/.test(password);
+
+    if (password.length < minLength) {
+      alert("Password must be at least " + minLength + " characters long.");
+    } else if (!hasUpperCase) {
+      alert("Password must contain at least one uppercase letter.");
+    } else if (!hasLowerCase) {
+      alert("Password must contain at least one lowercase letter.");
+    } else if (!hasNumber) {
+      alert("Password must contain at least one number.");
+    } else if (!hasSymbol) {
+      alert("Password must contain at least one symbol.");
+    } else if (password !== confirmPassword) {
+      alert("Passwords do not match.");
+    } else {
+      alert("Password is valid! ✅");
+      // You can now safely submit the form or continue
+    }
+  });
+    </script>
+
+</body>
+</html>
